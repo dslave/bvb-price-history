@@ -1,12 +1,12 @@
 {
   "symbol": "ECT",
   "instrument_type": "share",
-  "date": "2026-11-26",
+  "date": "2026-12-02",
   "name": null,
   "market": "REGS",
   "trades": 1,
-  "volume": 1000,
-  "value": 73,
+  "volume": 1,
+  "value": 0.073,
   "open": 0.073,
   "min": 0.073,
   "max": 0.073,
@@ -14,6 +14,6 @@
   "close": 0.073,
   "reference_price": 0.073,
   "change_percent": 0,
-  "fetchedAt": "2026-11-26T16:30:12Z",
+  "fetchedAt": "2026-12-02T16:30:46Z",
   "source": "BVB Historical Trading Info CSV export"
 }
