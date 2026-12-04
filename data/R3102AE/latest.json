@@ -1,12 +1,12 @@
 {
   "symbol": "R3102AE",
   "instrument_type": "bond",
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "name": null,
   "market": "EREGT",
   "trades": 1,
-  "volume": 55,
-  "value": 29409.05,
+  "volume": 1,
+  "value": 534.85,
   "open": 96.5049,
   "min": 96.5049,
   "max": 96.5049,
@@ -14,6 +14,6 @@
   "close": 96.5049,
   "reference_price": 96.5049,
   "change_percent": 0,
-  "fetchedAt": "2026-12-02T16:30:46Z",
+  "fetchedAt": "2026-12-04T16:30:18Z",
   "source": "BVB Historical Trading Info CSV export"
 }
