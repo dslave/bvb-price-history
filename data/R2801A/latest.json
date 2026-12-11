@@ -1,12 +1,12 @@
 {
   "symbol": "R2801A",
   "instrument_type": "bond",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "name": null,
   "market": "REGT",
   "trades": 1,
-  "volume": 50,
-  "value": 5242.5,
+  "volume": 234,
+  "value": 24539.58,
   "open": 99.2,
   "min": 99.2,
   "max": 99.2,
@@ -14,6 +14,6 @@
   "close": 99.2,
   "reference_price": 99.2,
   "change_percent": 0,
-  "fetchedAt": "2026-12-10T16:30:10Z",
+  "fetchedAt": "2026-12-11T16:30:14Z",
   "source": "BVB Historical Trading Info CSV export"
 }

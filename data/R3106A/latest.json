@@ -1,12 +1,12 @@
 {
   "symbol": "R3106A",
   "instrument_type": "bond",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "name": null,
   "market": "REGT",
-  "trades": 5,
-  "volume": 513,
-  "value": 54162.54,
+  "trades": 1,
+  "volume": 100,
+  "value": 10560,
   "open": 101.7,
   "min": 101.7,
   "max": 101.7,
@@ -14,6 +14,6 @@
   "close": 101.7,
   "reference_price": 101.7,
   "change_percent": 0,
-  "fetchedAt": "2026-12-10T16:30:10Z",
+  "fetchedAt": "2026-12-11T16:30:14Z",
   "source": "BVB Historical Trading Info CSV export"
 }
