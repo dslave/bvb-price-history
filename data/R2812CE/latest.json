@@ -1,12 +1,12 @@
 {
   "symbol": "R2812CE",
   "instrument_type": "bond",
-  "date": "2026-12-09",
+  "date": "2026-12-14",
   "name": null,
   "market": "EREGT",
-  "trades": 1,
-  "volume": 30,
-  "value": 15714,
+  "trades": 2,
+  "volume": 3,
+  "value": 1572.63,
   "open": 98,
   "min": 98,
   "max": 98,
@@ -14,6 +14,6 @@
   "close": 98,
   "reference_price": 98,
   "change_percent": 0,
-  "fetchedAt": "2026-12-09T16:30:20Z",
+  "fetchedAt": "2026-12-14T16:30:11Z",
   "source": "BVB Historical Trading Info CSV export"
 }
