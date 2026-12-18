@@ -4,20 +4,6 @@
   "source": "BVB market history",
   "values": [
     {
-      "date": "2026-11-04",
-      "close": 100.7,
-      "open": 100.6711,
-      "average": 100.7753,
-      "trades": 15,
-      "volume": 874,
-      "value": 493073.46,
-      "reference_price": 100.7,
-      "change_percent": 0,
-      "market": "EREGT",
-      "high": 100.8,
-      "low": 100.6711
-    },
-    {
       "date": "2026-11-05",
       "close": 100.8,
       "open": 100.701,
@@ -422,6 +408,20 @@
       "market": "EREGT",
       "high": 101.25,
       "low": 100.85
+    },
+    {
+      "date": "2026-12-18",
+      "close": 101.1949,
+      "open": 101.26,
+      "average": 100.9485,
+      "trades": 37,
+      "volume": 5103,
+      "value": 2756619.14,
+      "reference_price": 101.25,
+      "change_percent": -0.05,
+      "market": "EREGT",
+      "high": 101.26,
+      "low": 100.91
     }
   ]
 }
