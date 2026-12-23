@@ -4,20 +4,6 @@
   "source": "BVB market history",
   "values": [
     {
-      "date": "2026-10-27",
-      "close": 100.55,
-      "open": 100.55,
-      "average": 100.55,
-      "trades": 1,
-      "volume": 1,
-      "value": 100.82,
-      "reference_price": 100.59,
-      "change_percent": -0.04,
-      "market": "REGT",
-      "high": 100.55,
-      "low": 100.55
-    },
-    {
       "date": "2026-10-29",
       "close": 100,
       "open": 100.399,
@@ -422,6 +408,20 @@
       "market": "REGT",
       "high": 99.27,
       "low": 99.27
+    },
+    {
+      "date": "2026-12-23",
+      "close": 104.999,
+      "open": 98.406,
+      "average": 99.7246,
+      "trades": 3,
+      "volume": 25,
+      "value": 2527,
+      "reference_price": 99.27,
+      "change_percent": 5.77,
+      "market": "REGT",
+      "high": 104.999,
+      "low": 98.406
     }
   ]
 }
