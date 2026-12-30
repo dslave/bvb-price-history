@@ -1,2 +1,2 @@
 requests==2.33.0
-urllib3<2
+urllib3>=2.8.0,<3
